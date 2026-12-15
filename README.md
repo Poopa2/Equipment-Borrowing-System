@@ -23,11 +23,11 @@
 
 | 🏠 หน้าหลัก / คลังอุปกรณ์ | 📊 Admin Dashboard |
 | :---: | :---: |
-| [Equipment List]) | [Admin Dashboard] |
+| Equipment List | Admin Dashboard |
 
 | 🔄 ระบบขอยืม-คืนอุปกรณ์ | 📄 รายงานและการส่งออก PDF / Excel |
 | :---: | :---: |
-| [Borrow Flow] | [Reports] |
+| Borrow Flow | Reports |
 
 ---
 
