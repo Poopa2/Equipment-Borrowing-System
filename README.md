@@ -23,11 +23,11 @@
 
 | 🏠 หน้าหลัก / คลังอุปกรณ์ | 📊 Admin Dashboard |
 | :---: | :---: |
-| ![Equipment List](ใส่ลิงก์รูปหน้าคลังอุปกรณ์) | ![Admin Dashboard](ใส่ลิงก์รูปหน้า_Dashboard) |
+| [Equipment List]) | [Admin Dashboard] |
 
 | 🔄 ระบบขอยืม-คืนอุปกรณ์ | 📄 รายงานและการส่งออก PDF / Excel |
 | :---: | :---: |
-| ![Borrow Flow](ใส่ลิงก์รูปหน้าขอยืมอุปกรณ์) | ![Reports](ใส่ลิงก์รูปหน้ารายงาน) |
+| [Borrow Flow] | [Reports] |
 
 ---
 
