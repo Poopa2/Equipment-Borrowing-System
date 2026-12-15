@@ -14,7 +14,6 @@
 
 รองรับการทำงานแบบ **Role-Based Access Control (User & Admin)** ครอบคลุมตั้งแต่การค้นหาอุปกรณ์ ส่งคำขอยืม ติดตามสถานะ ไปจนถึงการอนุมัติ รับคืน ซ่อมบำรุง ส่งออกรายงาน และจัดการข้อมูลผ่าน RESTful API
 
-> 🔗 **Backend Repository:** `<ใส่ลิงก์ GitHub ของฝั่ง Backend (.NET 9 Web API) หากแยก Repository>`
 
 </div>
 
