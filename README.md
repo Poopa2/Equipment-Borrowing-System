@@ -11,11 +11,11 @@
 <!-- ลากรูปหน้าจอมาวางใน GitHub Editor เพื่อสร้างลิงก์รูปอัตโนมัติ -->
 | หน้าหลัก / คลังอุปกรณ์ | Admin Dashboard |
 | --- | --- |
-| ![Equipment List](ใส่ลิงก์รูปที่นี่) | ![Admin Dashboard](ใส่ลิงก์รูปที่นี่) |
+| [Equipment List] | [Admin Dashboard] |
 
 | ระบบขอยืม-คืนอุปกรณ์ | รายงานและการส่งออก PDF / Excel |
 | --- | --- |
-| ![Borrow Flow](ใส่ลิงก์รูปที่นี่) | ![Reports](ใส่ลิงก์รูปที่นี่) |
+| [Borrow Flow] | [Reports] |
 
 ---
 
